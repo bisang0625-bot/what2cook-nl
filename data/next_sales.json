@@ -1,18 +1,18 @@
 {
-  "scraped_at": "2026-11-29T04:03:08.665129",
+  "scraped_at": "2026-12-01T15:35:01.245437",
   "week_type": "next",
-  "week_number": "2026-49",
-  "start_date": "2026-11-30",
-  "end_date": "2026-12-06",
+  "week_number": "2026-50",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-13",
   "total_products": 0,
   "supermarkets": {
     "successful": [],
     "failed": [
       "Albert Heijn",
       "Dirk",
+      "Lidl",
       "ALDI",
       "Plus",
-      "Lidl",
       "Coop",
       "Hoogvliet"
     ]
