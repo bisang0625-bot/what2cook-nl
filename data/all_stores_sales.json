@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T02:31:09.129944",
+  "scraped_at": "2026-12-22T06:21:24.753391",
   "stores": {
     "Albert Heijn": {
       "success": false,
@@ -25,22 +25,22 @@
       "error": "Gemini API HTTP 402",
       "products": []
     },
-    "Plus": {
+    "Hoogvliet": {
       "success": false,
       "product_count": 0,
       "error": "Gemini API HTTP 402",
+      "products": []
+    },
+    "Plus": {
+      "success": false,
+      "product_count": 0,
+      "error": "HTTP 422",
       "products": []
     },
     "Coop": {
       "success": false,
       "product_count": 0,
-      "error": "Gemini API HTTP 402",
-      "products": []
-    },
-    "Hoogvliet": {
-      "success": false,
-      "product_count": 0,
-      "error": "Gemini API HTTP 402",
+      "error": "HTTP 422",
       "products": []
     }
   }
